@@ -1,0 +1,55 @@
+body {
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: 50px;
+  background-color: #f4f4f4;
+}
+
+#container {
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+}
+
+#status {
+  margin-bottom: 10px;
+  font-size: 1.2em;
+}
+
+#gameGrid {
+  display: grid;
+  /* サイズはJSで動的に設定されます */
+  width: 100%;
+  padding-top: 100%; /* 正方形を維持 */
+  position: relative;
+  background-color: #555;
+  border: 5px solid #333;
+}
+
+.cell {
+  position: absolute; /* gridの代わりにabsoluteで配置 */
+  border: 1px solid #333;
+  cursor: pointer;
+  box-sizing: border-box;
+  transition: background-color 0.15s, transform 0.1s;
+  background-color: #000; /* 初期状態: 黒 (オフ) */
+}
+
+.cell.on {
+  background-color: #fff; /* オン状態: 白 */
+}
+
+#message {
+  margin-top: 20px;
+  font-size: 1.5em;
+  color: green;
+  min-height: 30px;
+}
+
+#startButton {
+  padding: 10px 20px;
+  font-size: 1.1em;
+  cursor: pointer;
+}
